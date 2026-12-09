@@ -1,0 +1,18 @@
+# Arhive și copii de rezervă
+*.zip
+*.rar
+*.bak
+
+# Date confidențiale
+.env
+.env.*
+!.env.example
+*.sql
+/config/
+*.log
+
+# Setări locale
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

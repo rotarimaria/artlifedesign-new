@@ -1,0 +1,418 @@
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #e1e1e1;outline-offset:3px}
+.ald-legal-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 20px;padding:16px;color:#d0d0d0;font-size:14px}
+.ald-legal-links a,.ald-legal-links button,.ald-privacy-link{color:#e1e1e1;text-decoration:underline;background:none;border:0;font:inherit;cursor:pointer}
+.ald-consent{position:fixed;bottom:16px;left:16px;right:16px;max-width:760px;margin:auto;z-index:2147483000;background:#1b1b1b;color:#f5f5f5;border:1px solid #555555;border-radius:16px;padding:22px;box-shadow:0 12px 60px #0009;font:15px/1.55 system-ui,sans-serif}
+.ald-consent[hidden],.ald-consent [hidden]{display:none!important}
+.ald-consent h2{font:700 22px/1.2 system-ui;margin:0 0 10px;color:white}
+.ald-consent p{margin:8px 0 14px}.ald-consent a{color:#e1e1e1;text-decoration:underline}
+.ald-consent-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ald-consent button,.ald-map-placeholder button{font:600 14px system-ui;padding:12px 16px;border:1px solid #777777;border-radius:8px;background:#303030;color:white;cursor:pointer}
+.ald-consent button:hover,.ald-map-placeholder button:hover{background:#494949}
+.ald-consent label{display:flex;align-items:center;gap:10px;padding:9px 0}.ald-consent input{accent-color:#bcbcbc;width:18px;height:18px}
+.ald-map-placeholder{padding:24px;background:#262626;color:#fff;display:grid;gap:12px;min-height:180px;place-content:center;text-align:center}
+.ald-legal-page{max-width:900px;margin:0 auto;padding:40px 22px 80px;font:16px/1.75 system-ui;color:#e5e5e5}
+.ald-legal-page h1{font-size:clamp(28px,5vw,44px);line-height:1.15}.ald-legal-page h2{font-size:22px;margin-top:28px;color:#fff}.ald-legal-page a{color:#e1e1e1;text-decoration:underline}.ald-legal-page p{margin:12px 0}
+@media(max-width:550px){.ald-consent{bottom:8px;left:8px;right:8px;padding:15px;max-height:85vh;overflow:auto}.ald-consent-actions button{flex:1 1 100%}}
+
+iframe[data-ald-map][hidden]{display:none!important}.ald-legal-page button{background:#303030;color:white;border:1px solid #777777;border-radius:8px;padding:12px;cursor:pointer}
+
+.ald-consent-actions button[data-action="all"],.ald-consent-actions button[data-action="none"]{background:#303030;border-color:#777777;color:#fff;flex:1 1 150px}
+.ald-consent-actions button[data-action="all"]:hover,.ald-consent-actions button[data-action="none"]:hover{background:#494949}
+.ald-consent{max-height:calc(100dvh - 32px);overflow:auto}
+.ald-consent a:focus-visible,.ald-consent button:focus-visible,.ald-consent input:focus-visible{outline:3px solid #e1e1e1;outline-offset:3px}
+.ald-legal-links button{padding:0;min-height:32px}
+
+/* Neutral metallic consent controls: equal prominence for accept and refuse. */
+.ald-consent-actions button[data-action="all"],.ald-consent-actions button[data-action="none"]{background:linear-gradient(115deg,#b5b5b5,#f5f5f5,#c8c8c8);color:#151515;border-color:#d6d6d6}
+.ald-consent-actions button[data-action="all"]:hover,.ald-consent-actions button[data-action="none"]:hover{background:#ffffff;color:#151515}
+
+/* Same material finish on privacy controls and legal pages */
+.ald-consent{background:linear-gradient(145deg,#303030,#191919 55%,#141414);border-color:#858585;box-shadow:0 16px 60px #000a,inset 0 1px 0 #ffffff20}
+.ald-consent-actions button[data-action="all"],.ald-consent-actions button[data-action="none"]{background:var(--ald-metal);color:#141414;border-color:#e2e2e2}
+.ald-consent button,.ald-legal-page button,.ald-map-placeholder button{border-color:#888}
+.ald-legal-page{margin:clamp(16px,4vw,48px) auto;padding:clamp(24px,5vw,56px);width:calc(100% - 32px);box-sizing:border-box;border:1px solid #555;border-top:3px solid #bcbcbc;border-radius:16px;background:linear-gradient(150deg,#242424,#151515 60%);box-shadow:0 18px 48px #0004}
+.ald-legal-page h1{color:#f5f5f5;letter-spacing:-.035em;margin:24px 0}
+.ald-legal-page h2{border-top:1px solid #444;padding-top:24px}
+.ald-legal-page a{overflow-wrap:anywhere;text-underline-offset:3px}
+.ald-legal-links{border-top:1px solid #444}
+@media(max-width:550px){.ald-legal-page{padding:20px;margin:16px auto;border-radius:12px}.ald-consent{max-height:calc(100dvh - 16px);padding:16px}.ald-consent-actions button{min-height:44px;flex:1 1 100%}}
+
+/* ALD 93 — single visual layer */
+.hero h1.ald-hero-title{width:min(100%,1020px);margin:clamp(18px,3vw,36px) 0;line-height:0}
+.hero h1.ald-hero-title img{display:block;width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 5px 12px #0008)}
+.privacy-consent{display:grid!important;grid-template-columns:22px minmax(0,1fr)!important;align-items:start!important;gap:8px 12px!important;padding:16px!important}
+.privacy-consent input{grid-column:1;width:20px!important;height:20px!important;margin:3px 0 0!important;accent-color:#ccc}
+.ajax-form .privacy-consent label,.privacy-consent label{grid-column:2;display:block!important;width:auto!important;min-width:0!important;font-size:14px!important;line-height:1.6!important;margin:0!important}
+.privacy-consent .ald-privacy-link,.privacy-consent .field-error{grid-column:2;display:block!important;width:auto!important;max-width:none!important;white-space:normal!important;word-break:normal!important;font-size:14px!important;line-height:1.5!important}
+.ald-legal-shell{padding:clamp(105px,12vw,155px) 0 65px;min-height:65vh}
+.ald-legal-shell .ald-legal-page{margin:0 auto;max-width:1050px;width:100%;background:none;border:0;box-shadow:none;padding:0 0 30px;font-family:inherit}
+.ald-legal-shell .ald-legal-page h1{font-size:clamp(32px,5vw,62px);line-height:1.1;letter-spacing:-.045em}
+.ald-legal-shell .ald-legal-page h2{font-size:clamp(20px,2.5vw,27px);margin-top:30px;border-top:1px solid #444;padding-top:24px}
+.ald-legal-shell .ald-legal-page ul{padding-left:1.4em;list-style:disc}
+.ald-legal-shell .ald-legal-page li{margin:8px 0}
+.ald-legal-shell .ald-legal-page p{max-width:85ch}
+.ald-consent [data-options]{display:grid;gap:8px}
+.ald-consent [data-options] label{padding:12px;background:#262626;border:1px solid #555;border-radius:8px}
+.ald-consent-actions button{flex:1 1 170px;min-height:44px}
+.ald-consent h2{padding-right:35px}
+.ald-consent .ald-close{position:absolute;right:12px;top:12px;padding:7px 12px;min-height:36px}
+
+/* ALD Warm Silver — restrained interaction lighting, no permanent accent. */
+:root{--ald-light:#fff0dc;--ald-warm-edge:#c4b3a0;--ald-warm-glow:rgba(255,218,182,.18)}
+#homeWorksGrid .work-card,.portfolio-card{
+ background:#0b0b0c!important;border:1px solid #303033!important;
+ box-shadow:none!important;transition:border-color .35s ease,box-shadow .35s ease;
+}
+#homeWorksGrid .work-info,.portfolio-card .portfolio-content{min-height:0!important;padding:12px 14px!important}
+#homeWorksGrid .work-info h3,.portfolio-card .portfolio-content h3{margin-bottom:12px!important}
+#homeWorksGrid .work-actions-double,.portfolio-card .portfolio-card-actions{padding-top:8px!important}
+#homeWorksGrid .work-actions-double .work-order-btn,.portfolio-card .portfolio-card-actions .portfolio-action{
+ background:transparent!important;color:#ddd!important;box-shadow:none!important;
+ border:0!important;border-radius:0!important;min-height:36px!important;
+ transition:color .35s,text-shadow .35s!important;
+}
+#homeWorksGrid .work-order-btn i,.portfolio-card .portfolio-action i{color:inherit!important}
+#homeWorksGrid .work-new-badge,#homeWorksGrid.mobile-two-card-carousel .work-img>.work-new-badge{
+ animation:ald-warm-word 3s ease-in-out infinite!important;
+ box-shadow:none!important;transform:none!important;opacity:1!important;
+ color:#dedede!important;border-color:#555!important;background:#101010!important;
+}
+@keyframes ald-warm-word{
+ 0%,100%{text-shadow:0 0 0 transparent}
+ 50%{text-shadow:0 0 4px rgba(255,236,214,.8),0 0 9px rgba(255,210,164,.38)}
+}
+.gallery-order-simple{
+ display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px;
+ background:var(--ald-metal)!important;color:#151515!important;border:1px solid #bbb!important;
+ border-radius:9px!important;padding:12px 16px!important;min-height:44px!important;
+ width:100%!important;box-sizing:border-box;font-weight:800!important;
+}
+.gallery-order-simple i{color:inherit!important}
+.logo-link .logo-svg,.footer-logo-link .footer-logo{transition:filter .4s ease!important}
+.logo-link:is(:hover,:focus-visible,:active) .logo-svg,
+.footer-logo-link:is(:hover,:focus-visible,:active) .footer-logo{
+ filter:drop-shadow(0 0 4px rgba(255,228,196,.40)) drop-shadow(0 0 10px rgba(255,208,160,.20))!important;
+ transform:none!important;
+}
+#homeWorksGrid .work-card:is(:focus-within,:active),.portfolio-card:is(:focus-within,:active),
+.service-card-row:is(:focus-within,:active),.social-network:is(:focus-within,:active){
+ border-color:var(--ald-warm-edge)!important;box-shadow:0 0 12px var(--ald-warm-glow)!important;
+}
+@media(hover:hover) and (pointer:fine){
+ #homeWorksGrid .work-card:hover,.portfolio-card:hover,.service-card-row:hover,.social-network:hover{
+  border-color:var(--ald-warm-edge)!important;box-shadow:0 0 12px var(--ald-warm-glow)!important;
+ }
+}
+.site-navbar .nav-link:is(:hover,:focus-visible,:active),
+#homeWorksGrid .work-order-btn:is(:hover,:focus-visible,:active),
+.portfolio-card .portfolio-action:is(:hover,:focus-visible,:active),
+.site-footer a:is(:hover,:focus-visible,:active),
+.ald-legal-page a:is(:hover,:focus-visible,:active),
+.ald-legal-links :is(a,button):is(:hover,:focus-visible,:active),
+.ald-consent a:is(:hover,:focus-visible,:active){
+ color:var(--ald-light)!important;text-shadow:0 0 7px rgba(255,218,182,.40)!important;
+}
+:is(.btn-main,.nav-cta,.about-btn-primary,.gallery-order-simple,.form-submit,
+.btn-ghost,.about-btn-secondary,.filter-btn,.service-filter,.ald-consent button,
+.ald-map-placeholder button,.ald-legal-page button,.icon-btn,.contact-icon-link)
+:is(:hover,:focus-visible,:active){
+ border-color:var(--ald-warm-edge)!important;box-shadow:0 0 11px var(--ald-warm-glow)!important;
+}
+:is(.btn-main,.nav-cta,.about-btn-primary,.gallery-order-simple,.form-submit,
+.ald-consent-actions button[data-action="all"],.ald-consent-actions button[data-action="none"]):is(:hover,:focus-visible,:active){
+ background:var(--ald-metal)!important;color:#151515!important;
+ border-color:#d4c1ac!important;box-shadow:0 0 12px var(--ald-warm-glow)!important;
+}
+.gallery-thumb:is(:hover,:focus-visible,:active,.active),.gallery-thumb[aria-current="true"]{
+ border-color:var(--ald-warm-edge)!important;box-shadow:0 0 8px var(--ald-warm-glow)!important;
+}
+.contact-form-card :is(input,select,textarea):focus{
+ border-color:var(--ald-warm-edge)!important;box-shadow:0 0 8px var(--ald-warm-glow)!important;
+}
+@media(max-width:760px){
+ #homeWorksGrid.mobile-two-card-carousel .work-info{padding:9px 10px!important;min-height:0!important}
+ #homeWorksGrid.mobile-two-card-carousel .work-card{height:auto!important;min-height:0!important}
+ #homeWorksGrid.mobile-two-card-carousel .work-actions-double .work-order-btn{min-height:36px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ #homeWorksGrid .work-new-badge,#homeWorksGrid.mobile-two-card-carousel .work-img>.work-new-badge{animation:none!important}
+ .logo-link .logo-svg,.footer-logo-link .footer-logo,#homeWorksGrid .work-card,.portfolio-card{transition:none!important}
+}
+
+#homeWorksGrid .work-new-badge,#homeWorksGrid.mobile-two-card-carousel .work-img>.work-new-badge{animation:none!important;text-shadow:none!important}
+#homeWorksGrid .ald-new-word{animation:ald-warm-letters 3s ease-in-out infinite;display:inline-block}
+@keyframes ald-warm-letters{
+ 0%,100%{color:#c4c4c4;text-shadow:none}
+ 50%{color:#fff0dc;text-shadow:0 0 5px rgba(255,228,196,.7),0 0 10px rgba(255,208,160,.32)}
+}
+@media(prefers-reduced-motion:reduce){#homeWorksGrid .ald-new-word{animation:none;color:#dedede}}
+
+.logo-link::before{background:radial-gradient(circle,rgba(255,220,180,.14),transparent 68%)!important;}
+
+/* ALD 96: legal layout only; existing navigation and footer preserved */
+.ald-legal-links{display:flex;flex-flow:row wrap;align-items:center;justify-content:center;gap:10px 24px}
+.ald-legal-links a{white-space:nowrap;text-decoration:none}
+.ald-legal-shell .ald-legal-container{max-width:1240px}
+.ald-legal-heading{font-size:clamp(30px,4.5vw,56px);letter-spacing:-.04em;line-height:1.16;color:#e6e6e6;margin:0 0 24px}
+.ald-legal-tabs{display:flex;flex-wrap:wrap;gap:8px 26px;border-bottom:1px solid #373737;margin-bottom:36px}
+.ald-legal-tabs a{padding:12px 0;color:#aaa;text-decoration:none;font-size:14px;border-bottom:2px solid transparent}
+.ald-legal-tabs a[aria-current=page]{color:#eee;border-color:#ccc}
+.ald-legal-tabs a:hover,.ald-legal-toc a:hover{color:var(--ald-light);text-shadow:0 0 8px #ffe4c44a}
+.ald-legal-layout{display:grid;grid-template-columns:minmax(180px,245px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.ald-legal-toc{position:sticky;top:var(--ald-legal-offset,106px);max-height:calc(100dvh - var(--ald-legal-offset,106px) - 20px);overflow:auto}
+.ald-legal-toc summary{font-size:14px;color:#ddd;font-weight:700;cursor:pointer;margin-bottom:12px}
+.ald-legal-toc nav{display:flex;flex-direction:column;border-left:1px solid #333}
+.ald-legal-toc a{display:block;color:#aaa;text-decoration:none;font-size:14px;line-height:1.4;padding:9px 12px;border-left:2px solid transparent;margin-left:-1px}
+.ald-legal-toc a.active{color:#f5f5f5;border-left-color:#dbc5ae;background:#ffffff06}
+.ald-legal-date{font-size:12px;color:#aaa;margin:18px 0}
+.ald-legal-shell .ald-legal-page{min-width:0;margin:0;padding:0 0 35px;line-height:1.75;font-size:16px;color:#c7c7c7}
+.ald-legal-summary{padding:20px 24px;border:1px solid #383838;background:#151515;margin-bottom:26px}
+.ald-legal-summary p{margin:0 0 10px}
+.ald-legal-summary button,.ald-legal-page [data-ald-settings]{font:inherit;font-weight:600}
+.ald-legal-section{scroll-margin-top:var(--ald-legal-offset,106px);padding:0 0 20px}
+.ald-legal-shell .ald-legal-page h2{margin:0 0 12px;padding-top:24px;border-top:1px solid #303030;line-height:1.35;font-size:clamp(20px,2.3vw,26px)}
+.ald-table-wrap{overflow-x:auto;width:100%;margin:18px 0}
+.ald-table-wrap table{border-collapse:collapse;width:100%;min-width:470px;font-size:14px;text-align:left}
+.ald-table-wrap :is(th,td){padding:12px 10px;border-bottom:1px solid #383838;vertical-align:top;overflow-wrap:anywhere}
+.ald-table-wrap th{color:#f0f0f0}
+.ald-consent-launch{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:16px;z-index:4201;background:#202020;color:#ddd;border:1px solid #666;border-radius:8px;padding:9px 13px;font:600 12px/1.4 inherit;cursor:pointer;max-width:calc(100vw - 32px)}
+.ald-consent-launch:hover,.ald-consent-launch:focus-visible{border-color:#d4c1ac;color:#fff0dc;box-shadow:0 0 10px var(--ald-warm-glow)}
+.ald-consent{left:auto;right:16px;bottom:16px;margin:0;width:min(580px,calc(100vw - 32px));max-width:none;padding:20px;background:#1b1b1b;border-color:#555;box-shadow:0 12px 40px #0008;font-family:inherit}
+.ald-consent h2{font-size:19px}
+.ald-consent-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ald-consent-actions button{padding:10px 7px;line-height:1.3;font-size:13px}
+.ald-consent .ald-policy-links{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 15px;margin:14px 0 0;font-size:12px}
+.ald-consent details{background:#242424;border:1px solid #444;border-radius:6px;padding:10px 12px}
+.ald-consent details summary{cursor:pointer;font-size:14px}
+.ald-consent details p{font-size:13px;color:#bbb;margin:10px 0 0}
+.ald-consent [data-options] label{background:none;border:0;padding:8px 0}
+.ald-consent-launch[hidden]{display:none!important}
+@media(max-width:767px){.ald-legal-layout{grid-template-columns:minmax(0,1fr);gap:20px}.ald-legal-toc{position:static;max-height:none;overflow:visible;border:1px solid #333;padding:14px}.ald-legal-toc summary{margin:0}.ald-legal-toc details[open] summary{margin-bottom:12px}.ald-legal-date{margin:10px 0 0}.ald-legal-tabs{margin-bottom:22px;gap:0 18px}.ald-legal-tabs a{font-size:13px}.ald-legal-summary{padding:16px}.ald-legal-shell .ald-legal-page{font-size:15px}.ald-legal-links{gap:8px 16px}}
+@media(max-width:550px){.ald-consent{right:8px;bottom:8px;width:calc(100vw - 16px);padding:16px}.ald-consent-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.ald-consent-actions button[data-action=custom],.ald-consent-actions button[data-action=save]{grid-column:1/-1}.ald-consent-launch{left:8px;bottom:max(8px,env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+/* V97 — legal and consent refinements */
+.ald-legal-toc{scrollbar-width:none;-ms-overflow-style:none}
+.ald-legal-toc::-webkit-scrollbar{display:none}
+.ald-consent-launch{width:48px;height:48px;padding:0;border-radius:50%;display:grid;place-items:center;color:#d6c8b6}
+.ald-consent-launch[hidden]{display:none!important}
+.ald-consent{display:flex;flex-direction:column;max-height:calc(100dvh - 32px);overflow:hidden;padding:0;background:#1c1c1c;border:1px solid #484848;border-radius:18px;width:min(580px,calc(100vw - 32px));}
+.ald-consent[hidden]{display:none!important}
+.ald-consent.ald-custom-open{width:min(680px,calc(100vw - 32px))}
+.ald-cookie-head{display:flex;align-items:center;gap:12px;padding:18px 20px;border-bottom:1px solid #353535;color:#e7d5be;flex:none}
+.ald-cookie-head h2{margin:0;padding:0;flex:1;color:#eee;font-size:20px}
+.ald-consent .ald-close{position:static;padding:0;width:36px;height:36px;border-radius:50%;font-size:24px;flex:none;background:transparent}
+.ald-cookie-body{padding:16px 20px;overflow-y:auto;min-height:0;scrollbar-width:thin;scrollbar-color:#666 #1c1c1c;overscroll-behavior:contain}
+.ald-cookie-body::-webkit-scrollbar{width:5px}.ald-cookie-body::-webkit-scrollbar-thumb{background:#666;border-radius:8px}
+.ald-cookie-body p{font-size:14px;color:#c5c5c5;line-height:1.65;margin:0 0 10px}
+.ald-cookie-category{padding:14px 0;border-top:1px solid #393939}
+.ald-cookie-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+.ald-cookie-row h3{font-size:16px;margin:0;color:#eee}
+.ald-cookie-category small{color:#e7d5be;display:block;margin-bottom:8px}
+.ald-consent .ald-cookie-category details{border:0;padding:4px 0;background:none}
+.ald-cookie-category summary{list-style:none;color:#ddd}
+.ald-cookie-category summary::-webkit-details-marker{display:none}
+.ald-cookie-category summary::before{content:"+";margin-right:10px;color:#e7d5be;font-weight:bold}
+.ald-cookie-category details[open] summary::before{content:"−"}
+.ald-consent input.ald-switch{appearance:none;-webkit-appearance:none;position:relative;width:48px;height:26px;min-width:48px;border-radius:20px;border:1px solid #717171;background:#333;margin:0;cursor:pointer;transition:background .2s}
+.ald-switch::after{content:"";position:absolute;width:18px;height:18px;left:3px;top:3px;border-radius:50%;background:#bdbdbd;transition:transform .2s}
+.ald-consent input.ald-switch:checked{background:linear-gradient(120deg,#a5a5a5,#ededed,#bcbcbc)}
+.ald-switch:checked::after{transform:translateX(22px);background:#333}
+.ald-switch:disabled{opacity:.7;cursor:default}
+.ald-cookie-bottom{padding:14px 20px 18px;border-top:1px solid #393939;flex:none}
+.ald-cookie-bottom .ald-consent-actions{margin:0}
+.ald-cookie-bottom .ald-consent-actions button{border-radius:24px;font-size:13px;background:#252525!important;color:#e5e5e5!important;border:1px solid #999!important;min-height:44px}
+.ald-cookie-bottom .ald-consent-actions button:hover{border-color:#e7d5be!important;box-shadow:0 0 10px #ffe4c433!important}
+.ald-cookie-bottom .ald-policy-links{font-size:12px;gap:6px 12px}
+.ald-form-privacy-note{font-size:14px;color:#bdbdbd;line-height:1.65;margin:8px 0 14px}
+.ald-form-privacy-note a{color:#ddd;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:550px){.ald-consent,.ald-consent.ald-custom-open{width:calc(100vw - 16px);max-height:calc(100dvh - 16px);right:8px;bottom:8px}.ald-cookie-head,.ald-cookie-body,.ald-cookie-bottom{padding:12px 14px}.ald-cookie-head h2{font-size:17px}.ald-consent-launch{left:8px}}
+@media(prefers-reduced-motion:reduce){.ald-switch,.ald-switch::after{transition:none}}
+
+/* V98 — compact privacy interface, independent of global typography */
+.ald-consent,.ald-consent.ald-custom-open{
+ box-sizing:border-box;left:auto;right:20px;bottom:20px;
+ width:min(500px,calc(100vw - 40px));max-width:500px;
+ max-height:min(560px,calc(100dvh - 40px));font-size:14px!important;
+ line-height:1.5;border-radius:16px;
+}
+.ald-consent.ald-custom-open{width:min(560px,calc(100vw - 40px));max-width:560px}
+.ald-cookie-head{padding:12px 16px;gap:9px}
+.ald-cookie-head h2{font-size:18px!important;line-height:1.3!important;letter-spacing:0}
+.ald-cookie-head>svg{width:21px;height:21px;flex:none}
+.ald-consent .ald-close{width:32px;height:32px;min-height:32px;font-size:21px!important}
+.ald-cookie-body{padding:12px 16px;scrollbar-width:none}
+.ald-cookie-body::-webkit-scrollbar{display:none}
+.ald-cookie-body p{font-size:13px!important;line-height:1.55!important;margin:0 0 9px}
+.ald-cookie-category{padding:11px 0}
+.ald-cookie-row{margin-bottom:5px}
+.ald-cookie-row h3{font-size:15px!important;line-height:1.4!important}
+.ald-cookie-category small{font-size:12px!important;margin:0 0 5px}
+.ald-consent .ald-cookie-category details{padding:3px 0}
+.ald-cookie-category summary{font-size:12px!important;line-height:1.5;padding:3px 0}
+.ald-cookie-category details p{font-size:12px!important;margin:7px 0 0}
+.ald-cookie-bottom{padding:11px 16px 12px}
+.ald-cookie-bottom .ald-consent-actions{gap:6px}
+.ald-cookie-bottom .ald-consent-actions button{font-size:12px!important;line-height:1.3!important;padding:8px 6px;min-height:40px}
+.ald-cookie-bottom .ald-policy-links{margin:10px 0 0;gap:5px 10px}
+.ald-cookie-bottom .ald-policy-links a{font-size:11px!important;line-height:1.5!important;white-space:normal;text-underline-offset:2px}
+.ald-consent :focus-visible{outline:2px solid #d4c1ac;outline-offset:3px}
+.ald-legal-shell .ald-legal-heading{font-size:clamp(29px,3.4vw,46px)!important}
+.ald-legal-shell .ald-legal-page{font-size:15px;line-height:1.75}
+.ald-legal-shell .ald-legal-page :is(p,li){font-size:15px!important;line-height:1.75!important}
+.ald-legal-shell .ald-legal-page h2{font-size:clamp(19px,2vw,23px)!important}
+.ald-legal-shell .ald-legal-page .ald-legal-section:first-child h2{border-top:0;padding-top:0}
+.ald-legal-toc a{font-size:13px!important}
+.ald-legal-tabs a{font-size:14px!important}
+.ald-legal-toc{scrollbar-width:none}
+.ald-legal-toc::-webkit-scrollbar{display:none}
+@media(max-width:550px){
+ .ald-consent,.ald-consent.ald-custom-open{right:8px;bottom:max(8px,env(safe-area-inset-bottom));width:calc(100vw - 16px);max-width:none;max-height:min(580px,calc(100dvh - 24px))}
+ .ald-cookie-head,.ald-cookie-body,.ald-cookie-bottom{padding:11px 13px}
+ .ald-cookie-head h2{font-size:16px!important}
+ .ald-cookie-bottom .ald-consent-actions button{min-height:44px}
+ .ald-cookie-bottom .ald-policy-links a{font-size:12px!important}
+ .ald-legal-shell .ald-legal-page :is(p,li){font-size:14px!important}
+}
+
+/* Linkuri în text */
+.ald-legal-shell .ald-legal-page :is(p,li,td,th) a,
+.ald-form-privacy-note a,
+.ald-cookie-body :is(p,li) a {
+ font-size:inherit!important;
+ line-height:inherit!important;
+ font-weight:inherit;
+ letter-spacing:inherit;
+ vertical-align:baseline;
+ text-decoration-thickness:1px;
+ text-underline-offset:3px;
+ overflow-wrap:anywhere;
+}
+.ald-legal-shell .ald-legal-page :is(p,li,td,th) a:not(:hover):not(:focus-visible),
+.ald-form-privacy-note a:not(:hover):not(:focus-visible){
+ color:inherit;
+}
+.ald-legal-shell .ald-legal-page .ald-table-wrap :is(p,li){font-size:inherit!important;line-height:inherit!important;}
+
+/* Butoane flotante */
+:root{--ald-float-size:64px;--ald-float-edge:20px;--ald-float-icon:28px}
+.ald-consent-launch,#ald-native-chat-skin{
+ position:fixed;box-sizing:border-box;width:var(--ald-float-size);height:var(--ald-float-size);
+ min-width:0;min-height:0;padding:0;margin:0;border:1px solid #626262;border-radius:50%;
+ background:#202020;color:#e7d5be;display:grid;place-items:center;
+ bottom:calc(var(--ald-float-edge) + env(safe-area-inset-bottom,0px));
+ box-shadow:none;transition:border-color .25s,box-shadow .25s,color .25s;
+}
+.ald-consent-launch{left:calc(var(--ald-float-edge) + env(safe-area-inset-left,0px));z-index:4201;cursor:pointer}
+.ald-consent-launch[hidden],#ald-native-chat-skin[hidden]{display:none!important}
+.ald-consent-launch svg,#ald-native-chat-skin svg{width:var(--ald-float-icon);height:var(--ald-float-icon)}
+/* Buton chat */
+#ald-native-chat-skin{right:calc(var(--ald-float-edge) + env(safe-area-inset-right,0px));z-index:2147482998;pointer-events:none}
+
+
+
+.ald-consent-launch:is(:hover,:focus-visible,:active),
+#ald-native-chat-skin.ald-glow{
+ border-color:#c5b098;color:#fff0dc;box-shadow:0 0 15px #ffdab633;
+}
+#artlifeChatTeaser{
+ position:fixed!important;left:auto!important;top:auto!important;
+ right:calc(var(--ald-float-edge) + env(safe-area-inset-right,0px))!important;
+ bottom:calc(var(--ald-float-edge) + 80px + 14px + env(safe-area-inset-bottom,0px))!important;
+ z-index:4200;width:min(340px,calc(100vw - 32px));max-width:calc(100vw - 2 * var(--ald-float-edge));
+ background:#1c1c1c;color:#eee;border:1px solid #484848;border-radius:14px;
+ grid-template-columns:38px minmax(0,1fr) 26px;gap:10px;padding:12px;
+ box-shadow:0 8px 24px #0004;cursor:pointer;transform:none!important;animation:none!important;
+}
+html.ald-fab-styled #artlifeChatTeaser{bottom:calc(var(--ald-float-edge) + var(--ald-float-size) + 14px + env(safe-area-inset-bottom,0px))!important}
+#artlifeChatTeaser:is(:hover,:focus-within){border-color:#c5b098;box-shadow:0 0 12px #ffdab633}
+#artlifeChatTeaser .artlife-chat-teaser-avatar{width:38px;height:38px;border-radius:50%;background:#242424;color:#e7d5be;border:1px solid #555;box-shadow:none}
+#artlifeChatTeaser .artlife-chat-teaser-avatar i{font-size:19px}
+#artlifeChatTeaser .artlife-chat-online-dot{display:none}
+#artlifeChatTeaser strong{color:#eee;font-size:13px;line-height:1.4}
+#artlifeChatTeaser .artlife-chat-teaser-copy span{color:#bcbcbc;font-size:12px;line-height:1.45}
+#artlifeChatTeaser .artlife-chat-teaser-close{color:#bcbcbc;width:26px;height:26px;font-size:19px;background:none}
+#artlifeChatTeaser .artlife-chat-teaser-close:hover{color:#fff0dc;background:#303030}
+html.ald-native-chat .bpWebchat{border:1px solid #484848!important;border-radius:18px!important;box-shadow:0 12px 36px #0006!important}
+@media(max-width:767px){:root{--ald-float-size:52px;--ald-float-edge:16px;--ald-float-icon:24px}}
+@media(prefers-reduced-motion:reduce){.ald-consent-launch,#ald-native-chat-skin,#artlifeChatTeaser{transition:none!important}}
+
+
+/* Chat */
+#ald-native-chat-skin{
+ pointer-events:auto;cursor:pointer;z-index:4201;
+ transition:background .25s,border-color .25s,box-shadow .25s,color .25s;
+}
+#ald-native-chat-skin:is(:hover,:focus-visible,:active){
+ border-color:#c5b098;color:#fff0dc;box-shadow:0 0 15px #ffdab633;
+}
+#ald-native-chat-skin svg{color:inherit}
+#ald-native-chat-skin:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#artlifeChatTeaser{bottom:calc(var(--ald-float-edge) + var(--ald-float-size) + 14px + env(safe-area-inset-bottom,0px))!important}
+#ald-chat-frame{
+ position:fixed;right:calc(var(--ald-float-edge) + env(safe-area-inset-right,0px));
+ bottom:calc(var(--ald-float-edge) + env(safe-area-inset-bottom,0px));
+ width:min(460px,calc(100vw - 2 * var(--ald-float-edge)));
+ height:min(740px,calc(100dvh - 2 * var(--ald-float-edge)));
+ border:0;background:transparent;border-radius:18px;z-index:4202;
+ visibility:hidden;pointer-events:none;
+}
+#ald-chat-frame.ald-chat-open{visibility:visible;pointer-events:auto}
+.ald-chat-status{position:fixed;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){#ald-native-chat-skin{transition:none!important}}
+
+/* Fereastra chatului */
+#ald-chat-shell{position:fixed;right:calc(var(--ald-float-edge) + env(safe-area-inset-right,0px));bottom:calc(var(--ald-float-edge) + env(safe-area-inset-bottom,0px));width:min(460px,calc(100vw - 2 * var(--ald-float-edge)));height:min(740px,calc(100dvh - 2 * var(--ald-float-edge)));background:#151515;border:1px solid #484848;border-radius:18px;overflow:hidden;z-index:4202;display:flex;flex-direction:column}
+#ald-chat-shell[hidden]{display:none!important;visibility:hidden;pointer-events:none}.ald-chat-loading[hidden]{display:none!important}
+.ald-chat-shell-head{display:flex;align-items:center;justify-content:space-between;padding:7px 14px;border-bottom:1px solid #444;color:#eee;font-size:13px}
+.ald-chat-shell-head button{background:none;border:0;color:#eee;font-size:24px;cursor:pointer;line-height:1}
+#ald-chat-shell #ald-chat-frame{position:relative;inset:auto;width:100%;height:auto;flex:1;min-height:0;border-radius:0;visibility:visible}
+.ald-chat-loading{padding:10px 14px;color:#ddd;font-size:13px}
+
+#ald-chat-shell[hidden] #ald-chat-frame{visibility:hidden;pointer-events:none}
+
+/* Antetul local este afișat doar în timpul conectării. */
+#ald-chat-shell.ald-chat-connected .ald-chat-shell-head,
+#ald-chat-shell.ald-chat-connected .ald-chat-loading{display:none!important}
+#ald-chat-shell.ald-chat-connected #ald-chat-frame{flex:1;min-height:0;width:100%;border-radius:0}
+
+/* Închiderea conversației */
+#ald-chat-shell .ald-chat-close-connected{
+ display:none;position:absolute;top:12px;right:12px;width:40px;height:40px;
+ padding:0;margin:0;border:0;border-radius:6px;background:#202020;color:#ddd;
+ align-items:center;justify-content:center;cursor:pointer;z-index:2;box-shadow:none;
+}
+#ald-chat-shell.ald-chat-connected:not([hidden]) .ald-chat-close-connected{display:flex}
+#ald-chat-shell .ald-chat-close-connected:is(:hover,:focus-visible){color:#fff0dc;background:#202020;box-shadow:none}
+#ald-chat-shell .ald-chat-close-connected:focus-visible{outline:2px solid #d4c1ac;outline-offset:1px}
+
+/* Închidere chat */
+#ald-chat-close-local{
+ position:fixed!important;z-index:2147483647!important;
+ width:54px!important;height:48px!important;min-width:0!important;min-height:0!important;
+ margin:0!important;padding:0!important;border:0!important;border-radius:6px!important;
+ background:#202020!important;color:#ddd!important;box-shadow:none!important;
+ transform:none!important;opacity:1!important;visibility:visible!important;
+ pointer-events:auto!important;place-items:center;cursor:pointer;
+}
+#ald-chat-close-local[hidden]{display:none!important;pointer-events:none!important}
+#ald-chat-close-local:hover{color:#fff0dc!important}
+#ald-chat-close-local:focus-visible{outline:2px solid #d4c1ac!important;outline-offset:1px}
+#ald-chat-shell .ald-chat-shell-head button{visibility:hidden}
+
+/* Închidere chat */
+#ald-chat-shell{isolation:isolate}
+#ald-chat-shell #ald-chat-frame{z-index:0}
+#ald-chat-shell #ald-chat-close-local{
+ position:absolute!important;inset:0 0 auto auto!important;
+ width:62px!important;height:64px!important;
+ z-index:10!important;border-radius:0 17px 0 0!important;
+ background:#202020!important;display:grid!important;
+}
+#ald-chat-shell:not(.ald-chat-connected) #ald-chat-close-local{
+ height:44px!important;background:#151515!important;
+}
+#ald-chat-shell #ald-chat-close-local[hidden],
+#ald-chat-shell[hidden],#ald-chat-shell[hidden] #ald-chat-frame{
+ display:none!important;visibility:hidden!important;pointer-events:none!important;
+}

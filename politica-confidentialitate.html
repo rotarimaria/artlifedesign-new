@@ -1,0 +1,370 @@
+<!doctype html><html lang="ro"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<meta content="#101013" name="theme-color"/>
+<title>Politica de confidențialitate | Art Life Design</title>
+
+<!-- FONTURI -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- ICONIȚE -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.4/font/bootstrap-icons.css" rel="stylesheet"/>
+<!-- CSS PRINCIPAL -->
+<link href="css/style.css?v=105" rel="stylesheet"/>
+<!-- FIXURI MOBILE / SCROLL -->
+<style>
+
+    html {
+      width: 100%;
+      max-width: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      width: 100%;
+      max-width: 100%;
+      min-height: 100vh;
+      min-height: 100dvh;
+
+      overflow-x: hidden;
+      overflow-y: auto;
+
+      -webkit-overflow-scrolling: touch;
+    }
+
+    /* =========================================================
+       FILTRE PORTOFOLIU
+       ========================================================= */
+
+    .portfolio-tools {
+      width: 100%;
+      min-width: 0;
+    }
+
+    .portfolio-search {
+      width: 100%;
+      min-width: 0;
+    }
+
+    .portfolio-search input {
+      width: 100%;
+      min-width: 0;
+    }
+
+    /* =========================================================
+       MODAL GALERIE
+       ========================================================= */
+
+    .gallery-modal {
+      overflow-y: auto;
+      overflow-x: hidden;
+
+      overscroll-behavior: contain;
+
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .gallery-box,
+    .gallery-image-wrap,
+    .gallery-details {
+      min-width: 0;
+    }
+
+    /* =========================================================
+       TELEFON / TABLETĂ
+       ========================================================= */
+
+    @media (max-width: 768px) {
+
+      body {
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        -webkit-overflow-scrolling: touch;
+      }
+
+      /* ---------------------------------------------------------
+         FILTRELE POT FI DERULATE ORIZONTAL
+         --------------------------------------------------------- */
+
+      .portfolio-filters {
+        display: flex;
+        flex-wrap: nowrap;
+
+        gap: 8px;
+
+        width: 100%;
+        max-width: 100%;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        padding: 4px 2px 10px;
+
+        -webkit-overflow-scrolling: touch;
+
+        overscroll-behavior-x: contain;
+
+        scrollbar-width: thin;
+
+        scroll-snap-type: x proximity;
+      }
+
+      .portfolio-filters .filter-btn {
+        flex: 0 0 auto;
+
+        white-space: nowrap;
+
+        scroll-snap-align: start;
+      }
+
+      /* ---------------------------------------------------------
+         MODAL / CARTONAȘ DESCHIS
+         --------------------------------------------------------- */
+
+      .gallery-modal {
+        position: fixed;
+
+        inset: 0;
+
+        width: 100vw;
+        height: 100vh;
+        height: 100dvh;
+
+        align-items: flex-start !important;
+
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+
+        -webkit-overflow-scrolling: touch;
+
+        overscroll-behavior-y: contain;
+
+        padding-top: max(
+          64px,
+          env(safe-area-inset-top)
+        ) !important;
+
+        padding-right: 12px !important;
+
+        padding-bottom: max(
+          24px,
+          env(safe-area-inset-bottom)
+        ) !important;
+
+        padding-left: 12px !important;
+      }
+
+      .gallery-box {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+
+        margin: 0 auto 30px !important;
+
+        overflow: visible !important;
+      }
+
+      .gallery-image-wrap {
+        width: 100% !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+
+        overflow: hidden;
+      }
+
+      .gallery-image-wrap img {
+        display: block;
+
+        width: 100% !important;
+
+        height: auto !important;
+
+        max-width: 100%;
+        max-height: 55vh;
+
+        object-fit: contain;
+      }
+
+      .gallery-details {
+        display: block;
+
+        width: 100%;
+
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+
+        overflow: visible !important;
+
+        padding-bottom: 32px;
+      }
+
+      /*
+        Butonul de închidere rămâne accesibil
+        când utilizatorul derulează conținutul.
+      */
+
+      .gallery-close {
+        position: fixed !important;
+
+        top: max(
+          12px,
+          env(safe-area-inset-top)
+        );
+
+        right: 12px;
+
+        z-index: 10005;
+      }
+
+      /*
+        Săgețile laterale nu trebuie să blocheze
+        scroll-ul pe telefon.
+      */
+
+      .gallery-prev,
+      .gallery-next {
+        z-index: 10004;
+      }
+
+    }
+
+    /* =========================================================
+       ECRANE FOARTE MICI
+       ========================================================= */
+
+    @media (max-width: 480px) {
+
+      .portfolio-header {
+        overflow: hidden;
+      }
+
+      .portfolio-tools {
+        width: 100%;
+      }
+
+      .portfolio-search {
+        width: 100%;
+      }
+
+      .portfolio-search input {
+        font-size: 16px;
+      }
+
+      .gallery-modal {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+      }
+
+      .gallery-image-wrap img {
+        max-height: 50vh;
+      }
+
+    }
+
+  </style>
+<!-- Botpress -->
+<link href="images/ald-favicon.png?v=93" rel="icon" sizes="256x256" type="image/png"/><link href="favicon.ico?v=93" rel="shortcut icon"/><link href="images/ald-favicon.png?v=93" rel="apple-touch-icon"/>
+<link href="css/ald-consent.css?v=110" rel="stylesheet"/>
+
+<link rel="stylesheet" href="api/theme.css.php?v=111">
+</head><body data-ald-page="privacy"><nav class="site-navbar nav-scrolled" id="navbarTop">
+<div class="container nav-wrap">
+<a aria-label="ArtLife Design" class="logo-link" href="index.html#home">
+<img alt="ArtLife Design" class="logo-svg" src="images/ald-logo.png?v=117"/>
+</a>
+<button aria-expanded="false" aria-label="Deschide meniul" class="nav-menu icon-btn" id="navMenu" type="button">
+<i class="bi bi-list"></i>
+</button>
+<div class="nav-links-wrap" id="navLinksWrap">
+<a class="nav-link" href="index.html#about">
+          Despre noi
+        </a>
+<a class="nav-link" href="index.html#services">
+          Servicii
+        </a>
+<a class="nav-link" href="lucrari.html">
+          Lucrări
+        </a>
+<a class="nav-link" href="index.html#contact">
+          Contact
+        </a>
+</div>
+<a class="nav-cta btn-arrow" href="index.html#contact">
+
+        Solicită ofertă
+
+        <i class="bi bi-arrow-right"></i>
+</a>
+</div>
+</nav><main class="ald-legal-shell"><div class="container ald-legal-container"><h1 class="ald-legal-heading">Politica de confidențialitate</h1><nav class="ald-legal-tabs" aria-label="Pagini juridice"><a href="politica-confidentialitate.html" aria-current="page">Politica de confidențialitate</a><a href="politica-cookies.html">Politica de cookies</a><a href="termeni-si-conditii.html">Termeni și condiții</a></nav><div class="ald-legal-layout"><aside class="ald-legal-toc"><details open><summary>Cuprins</summary><nav aria-label="Capitole"><a href="#capitol-1">Despre această politică</a><a href="#capitol-2">Cine răspunde de date</a><a href="#capitol-3">Ce date primim</a><a href="#capitol-4">Cum gestionăm solicitările</a><a href="#capitol-5">De ce folosim datele</a><a href="#capitol-6">Fotografii, machete și materiale</a><a href="#capitol-7">Cookies și servicii externe</a><a href="#capitol-8">Cine poate primi datele</a><a href="#capitol-9">Cât timp păstrăm datele</a><a href="#capitol-10">Protecția datelor</a><a href="#capitol-11">Drepturile tale</a><a href="#capitol-12">Actualizarea politicii</a></nav></details><p class="ald-legal-date">Actualizat: 8 decembrie 2026</p></aside><article class="ald-legal-page"><section id="capitol-1" class="ald-legal-section"><h2>1. Despre această politică</h2><p>Explicăm ce informații primim atunci când vizitezi site-ul, ne contactezi sau soliciți o lucrare, de ce le folosim și cum îți poți exercita drepturile.</p></section><section id="capitol-2" class="ald-legal-section"><h2>2. Cine răspunde de date</h2><p>Art Life Design SRL, str. Nicolae Milescu Spătaru 30, Chișinău, Republica Moldova.</p><p>E-mail: <a href="mailto:info.artlifedesign@gmail.com">info.artlifedesign@gmail.com</a><br>Telefon: <a href="tel:+37360980008">+373 60 980 008</a> și <a href="tel:+37360800013">+373 60 800 013</a><br>Website: <a href="https://artlifedesign.md/">artlifedesign.md</a></p></section><section id="capitol-3" class="ald-legal-section"><h2>3. Ce date primim</h2><p>Prin formular primim numele, prenumele, telefonul, e-mailul, serviciul ales și mesajul. Dacă ne contactezi direct, primim informațiile pe care ni le comunici. Pentru comenzi putem primi date de facturare, livrare și informații despre lucrare.</p><p>Furnizorii tehnici pot primi adresa IP, informații despre browser, dispozitiv și momentul accesării. Chatul opțional poate primi mesajele și identificatorii conversației.</p></section><section id="capitol-4" class="ald-legal-section"><h2>4. Cum gestionăm solicitările</h2><p>Formularul transmite mesajul prin FormSubmit către adresa de e-mail configurată a companiei. Folosim informațiile pentru a răspunde, clarifica proiectul și pregăti oferta. Confirmarea tehnică a formularului nu înseamnă confirmarea unei comenzi.</p><p>Nu este necesar să accepți serviciile opționale pentru a ne contacta. Trimiterea mesajului nu reprezintă abonare la publicitate.</p></section><section id="capitol-5" class="ald-legal-section"><h2>5. De ce folosim datele</h2><ul><li>Pentru oferte solicitate de tine și pregătirea unui contract: demersuri la cererea ta înainte de încheierea acestuia.</li><li>Pentru executarea lucrărilor: îndeplinirea contractului.</li><li>Pentru comunicarea cu reprezentanții companiilor, răspunsuri generale și securitate: interesul legitim de a gestiona relațiile și proteja site-ul, respectând drepturile tale.</li><li>Pentru facturi și alte documente obligatorii: îndeplinirea obligațiilor legale.</li><li>Pentru servicii opționale: acordul tău, atunci când este necesar.</li></ul><p>Fără datele obligatorii din formular este posibil să nu putem procesa solicitarea.</p></section><section id="capitol-6" class="ald-legal-section"><h2>6. Fotografii, machete și materiale</h2><p>Materialele pentru producție pot conține date personale. Trimite doar ce este necesar lucrării și elimină informațiile inutile. Dacă materialele conțin date ale altor persoane, trebuie să ai dreptul de a le transmite. Evită datele sensibile, inclusiv în chat.</p><p>Folosirea materialelor în portofoliu sau publicitate este un scop separat și necesită un temei propriu.</p></section><section id="capitol-7" class="ald-legal-section"><h2>7. Cookies și servicii externe</h2><p>Google Maps și Botpress sunt opționale și se activează în funcție de preferințele tale. Google Fonts și jsDelivr furnizează fonturi și iconițe și pot primi date tehnice la încărcare. FormSubmit primește datele formularului atunci când îl trimiți.</p><p>Marketingul companiei nu înseamnă automat că site-ul folosește pixeli de urmărire. În configurația acestui site nu sunt identificate scripturi de analiză sau urmărire publicitară. Dacă sunt adăugate, informațiile și setările vor fi actualizate înainte de activare.</p><p>Detalii în <a href='politica-cookies.html'>Politica de cookies</a>.</p></section><section id="capitol-8" class="ald-legal-section"><h2>8. Cine poate primi datele</h2><p>În funcție de solicitare, datele pot fi accesate de personal autorizat, furnizorii de găzduire, e-mail și servicii tehnice, prestatorii necesari lucrării, serviciile contabile și autoritățile competente, când este necesar.</p><p>Unii furnizori pot prelucra date în alte țări. Transferurile trebuie să respecte condițiile aplicabile și să beneficieze de garanțiile necesare. Poți solicita informații despre destinatari și garanții la adresa de contact.</p></section><section id="capitol-9" class="ald-legal-section"><h2>9. Cât timp păstrăm datele</h2><p>Păstrarea depinde de scop: solicitările și corespondența, cât este necesar pentru răspuns și discuțiile aferente; fișierele de producție, pentru executare, predare și rezolvarea problemelor; documentele contabile, pe durata obligatorie; datele tehnice și cele pentru litigii, cât este justificat.</p><p>Păstrarea pentru comenzi viitoare necesită un motiv separat. Datele care nu mai sunt necesare trebuie șterse sau anonimizate. Preferințele cookies sunt valabile 180 de zile.</p></section><section id="capitol-10" class="ald-legal-section"><h2>10. Protecția datelor</h2><p>Accesul la date trebuie limitat la persoanele care au nevoie de ele pentru activitatea lor. Protejarea conturilor, a fișierelor și a comunicațiilor face parte din gestionarea responsabilă a informațiilor. Niciun sistem online nu poate garanta securitate absolută.</p></section><section id="capitol-11" class="ald-legal-section"><h2>11. Drepturile tale</h2><p>Poți solicita acces la date, o copie, corectarea, ștergerea, limitarea utilizării, portabilitatea și opoziția față de utilizarea bazată pe interes legitim, în condițiile aplicabile. Beneficiezi și de protecția privind anumite decizii exclusiv automatizate.</p><p>Poți retrage acordul oricând, fără a afecta utilizarea anterioară. Scrie la <a href='mailto:info.artlifedesign@gmail.com'>info.artlifedesign@gmail.com</a>. Dacă este necesar, putem verifica identitatea. Termenul obișnuit de răspuns este o lună, cu posibilitatea prelungirii în condițiile aplicabile.</p><p>Poți depune o plângere la <a href='https://datepersonale.md/'>Centrul Național pentru Protecția Datelor cu Caracter Personal</a>.</p></section><section id="capitol-12" class="ald-legal-section"><h2>12. Actualizarea politicii</h2><p>Actualizăm această pagină când se schimbă serviciile, scopurile sau condițiile de prelucrare. Versiunea actuală este disponibilă aici.</p></section></article></div></div></main><footer class="site-footer">
+<div class="container footer-inner">
+<div class="footer-brand">
+<a class="footer-logo-link" href="index.html#home">
+<img alt="ArtLife Design" class="footer-logo" src="images/ald-logo.png?v=117"/>
+</a>
+<p>
+
+          Publicitate vizuală pentru branduri care vor
+          să iasă în evidență.
+
+        </p>
+</div>
+<div class="footer-nav-block">
+<h4>
+          Navigare
+        </h4>
+<div class="footer-links">
+<a href="index.html#about">
+            Despre noi
+          </a>
+<a href="index.html#services">
+            Servicii
+          </a>
+<a href="lucrari.html">
+            Lucrări
+          </a>
+<a href="index.html#contact">
+            Contact
+          </a>
+</div>
+</div>
+<div class="footer-social-block">
+<h4>
+          Urmărește-ne
+        </h4>
+<div class="footer-links">
+<a href="https://www.instagram.com/design.artlife/" rel="noopener" target="_blank">
+            Instagram ↗
+          </a>
+<a href="https://www.tiktok.com/@art.life.design" rel="noopener" target="_blank">
+            TikTok ↗
+          </a>
+<a href="https://www.facebook.com/p/Art-Life-Design-100063504763244/" rel="noopener" target="_blank">
+            Facebook ↗
+          </a>
+</div>
+</div>
+</div>
+<div class="container footer-bottom">
+<p>
+
+        © 2026 Art Life Design. Toate drepturile rezervate.
+
+      </p>
+<span>
+
+        Chișinău, Moldova
+
+      </span>
+</div>
+<div class="ald-legal-links"><a href="politica-confidentialitate.html">Politica de confidențialitate</a><a href="politica-cookies.html">Politica de cookies</a><a href="termeni-si-conditii.html">Termeni și condiții</a></div></footer><script src="js/ald-consent.js?v=111"></script><script src="js/brand-logo.js?v=117"></script><script src="js/ald-legal-nav.js?v=97"></script></body></html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Asistent virtual – Art Life Design</title>
+<style>
+html,body{margin:0;width:100%;height:100%;background:transparent!important;overflow:hidden;color-scheme:dark}
+.bpFab,.bpFabWrapper,.bpFabContainer{display:none!important}
+.bpWebchat{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;border:0!important;border-radius:0!important;box-sizing:border-box}
+</style>
+</head>
+<body>
+<script>
+(()=>{
+ "use strict";
+ try {
+   if(window.parent===window||window.parent.location.origin!==location.origin)return;
+   const c=JSON.parse(localStorage.getItem("ald_privacy_v2")||"null");
+   if(!c||c.version!==2||c.chat!==true||Date.now()<c.time||Date.now()-c.time>=180*86400000)return;
+   const script=document.createElement("script");
+   script.src="https://cdn.botpress.cloud/webchat/v5.0/inject.js";
+   document.head.append(script);
+ } catch {}
+})();
+</script>
+</body>
+</html>
